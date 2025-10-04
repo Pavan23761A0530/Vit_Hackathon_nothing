@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>NASA Real Time Data and Ground Data Observations</title>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: url('https://d2pn8kiwq2w21t.cloudfront.net/images/PIA26285.width-1320.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        h1 {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .button-container {
+            margin: 30px 0;
+            display: flex;
+            gap: 40px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            background-color: #ff5722;
+            color: white;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            background-color: #e64a19;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>NASA Real Time Data and Ground Data Observations</h1>
+    <div class="button-container">
+        <button
+            onclick="openSheet('https://docs.google.com/spreadsheets/d/13XqyHmvt9K-5iIZ-o3OyQ3qbVGthb4rYDTmcVHNG9wQ/edit?gid=0#gid=0')">2024-2025
+            (Mirchi)</button>
+        <button
+            onclick="openSheet('https://docs.google.com/spreadsheets/d/13XqyHmvt9K-5iIZ-o3OyQ3qbVGthb4rYDTmcVHNG9wQ/edit?gid=1041973455')">2025-2026
+            (Cotton)</button>
+    </div>
+
+    <script>
+        function openSheet(url) {
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+
+</html>
